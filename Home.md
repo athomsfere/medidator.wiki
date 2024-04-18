@@ -2,6 +2,12 @@
 
 Welcome. Right now Medidator is still coming alive for an alpha of sorts.
 
+The project is 100% open source, and we use open source and free stuff under the hood. 
+
+If you really love what we are doing, 
+
+[!["Buy Me A Coffee"](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://buymeacoffee.com/austintfrench)
+
 The goal of Medidator is to be a tool to help catalog or audit your media files. Specifically, to help you work with hundreds (or more) files.
 
 If you use Plex, Jellyfin, Kodi or similar files this might be exactly what you need to get your files sorted. 
